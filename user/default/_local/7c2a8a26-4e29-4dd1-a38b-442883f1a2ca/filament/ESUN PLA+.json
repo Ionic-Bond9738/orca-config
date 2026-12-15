@@ -1,0 +1,62 @@
+{
+	"cool_plate_temp": [
+		"65"
+	],
+	"cool_plate_temp_initial_layer": [
+		"65"
+	],
+	"default_filament_colour": [
+		"#000000"
+	],
+	"eng_plate_temp": [
+		"65"
+	],
+	"eng_plate_temp_initial_layer": [
+		"65"
+	],
+	"filament_end_gcode": [
+		"; filament end gcode \n;END gcode for filament\n"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_max_volumetric_speed": [
+		"14"
+	],
+	"filament_settings_id": [
+		"ESUN PLA+"
+	],
+	"filament_start_gcode": [
+		"; Filament start gcode\nG92 E0 ; reset extruder\nG1 Z1.0 F3000 ; move z up little to prevent scratching of surface\nG1 X2 Y20 Z0.3 F5000.0 ; move to start-line position\nG1 X2 Y200.0 Z0.3 F1500.0 E15 ; draw 1st line\nG1 X2 Y200.0 Z0.4 F5000.0 ; move to side a little\nG1 X2 Y20 Z0.4 F1500.0 E15 ; draw 2nd line\nG92 E0 ; reset extruder\nG1 E-2 Z10.0 F3000 ; move z up little to prevent scratching of surface\nG92 E0 ;\n"
+	],
+	"from": "Bundle",
+	"hot_plate_temp": [
+		"65"
+	],
+	"hot_plate_temp_initial_layer": [
+		"65"
+	],
+	"inherits": "Generic PLA @System",
+	"name": "ESUN PLA+",
+	"nozzle_temperature": [
+		"215"
+	],
+	"nozzle_temperature_initial_layer": [
+		"225"
+	],
+	"pressure_advance": [
+		"0.05"
+	],
+	"textured_plate_temp": [
+		"65"
+	],
+	"textured_plate_temp_initial_layer": [
+		"65"
+	],
+	"version": "1.9.0.2"
+}

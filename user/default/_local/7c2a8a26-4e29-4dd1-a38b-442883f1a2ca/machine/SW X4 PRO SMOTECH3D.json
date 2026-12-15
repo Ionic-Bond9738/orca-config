@@ -1,0 +1,49 @@
+{
+	"bed_custom_texture": "C:\\\\Users\\\\smo\\\\Desktop\\\\Orca Slicer\\\\Bedtexture.png",
+	"change_filament_gcode": "M600",
+	"deretraction_speed": [
+		"40"
+	],
+	"from": "Bundle",
+	"inherits": "MyKlipper 0.4 nozzle",
+	"machine_end_gcode": "G91 ;Relative positioning\nG1 E-2 F2700 ;Retract a bit\nG1 E-2 Z0.2 F2400 ;Retract and raise Z\nG1 X5 Y5 F3000 ;Wipe out\nG1 Z1 ;Raise Z more\nG90 ;Absolute positionning\nG1 X5 Y220 F3000 ;Wipe out\nM106 S0 ;Turn-off fan\nM104 S0 ;Turn-off hotend\nM140 S0 ;Turn-off bed\nM84 X Y E ;Disable all steppers but Z",
+	"machine_pause_gcode": "M601",
+	"machine_start_gcode": "M190 S[bed_temperature_initial_layer_single]\nM109 S[nozzle_temperature_initial_layer]\nPRINT_START EXTRUDER=[nozzle_temperature_initial_layer] BED=[bed_temperature_initial_layer_single]\nG28;\nBED_MESH_PROFILE LOAD=\"default\"\n\n;Generated with Cura_SteamEngine 4.8.0",
+	"name": "SW X4 PRO SMOTECH3D",
+	"nozzle_type": [
+		"brass"
+	],
+	"print_host": "192.168.3.71",
+	"print_host_webui": "192.168.3.71",
+	"printable_area": [
+		"0x0",
+		"240x0",
+		"240x240",
+		"0x240"
+	],
+	"printable_height": "260",
+	"printer_extruder_id": [
+		"1",
+		"1",
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow"
+	],
+	"printer_settings_id": "SW X4 PRO SMOTECH3D",
+	"retraction_length": [
+		"0.5"
+	],
+	"retraction_speed": [
+		"40"
+	],
+	"support_multi_bed_types": "1",
+	"thumbnails": "256x256/PNG",
+	"time_cost": "10",
+	"version": "1.9.0.2",
+	"z_hop": [
+		"0.8"
+	]
+}
